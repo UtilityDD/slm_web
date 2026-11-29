@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "include": [
+    "/api/landing-visits",
+    "/api/landing-stats",
+    "/api/landing-boards"
+  ],
+  "exclude": []
+}
